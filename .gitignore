@@ -1,0 +1,40 @@
+# Godot / build artifacts
+.godot/
+build/
+*.import
+*.tmp
+*.bak
+
+# Local toolchains and third-party binaries
+tools/cloudflared
+tools/godot/
+tools/blender/
+tools/blender_user/
+tools/pydeps/
+tools/uv/
+tools/mcp_readme.md
+
+# Environment-specific helper scripts
+tools/blender_env.sh
+tools/blender_headless.sh
+tools/blender_mcp_launch.sh
+tools/ensure_blender_mcp.sh
+tools/run_blender_mcp.sh
+tools/test_blender_mcp.py
+tools/start_codex.sh
+tools/start_vscode.sh
+CODEX_PROMPT.md
+
+# Local agent / cloud configuration
+.agents/
+.aws/
+.codex/
+
+# Research raw materials (third-party media, web snapshots, browser profiles)
+research/assets/
+research/raw/
+research/video_refs/
+
+# Comparison sheets containing third-party source frames
+docs/comparison.jpg
+docs/comparison_site.jpg

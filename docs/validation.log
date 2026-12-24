@@ -1,0 +1,231 @@
+Chrome/157.0.8103.78
+http://127.0.0.1:34979/index.html 1920x1080 index.pck 14981560
+[log] Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+[log] OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+[log] Build configuration: Emscripten 6.0.12, single-threaded, no GDExtension support.
+Godot splash removed after 5.531 s
+WebGL renderer: ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL 4.5.0)
+Start screenshot received after 5.989 s
+Pointer lock active
+W held for 3015 ms. Browser RAF/s 60.0 (not engine FPS)
+Sent Shift + W for 4.8s; inspect inside.png
+Escape released pointer
+Viewport pixels changed after W: 58.1%
+PASS docs/web
+
+WUCHENG 82 meshes 414 collision boxes 251224 triangles
+Info: Saved as "campus_core.blend"
+16:35:35 | INFO: Finished glTF 2.0 export in 0.6593916416168213 s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+Blender quit
+Web build written to build/web
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Teaching04 [P: (-23.70169, 0.0, -484.1767), S: (64.82254, 20.1, 40.06763)]
+PASS Dormitory07 [P: (145.1708, 0.0, -531.6675), S: (92.08745, 23.2, 19.87497)]
+PASS ray (14.0, 1.0, 10.0) to (14.0, 1.0, -5.0) returned SouthGate
+PASS ray (0.0, 1.0, 30.0) to (0.0, 1.0, -35.0) returned clear
+PASS ray (0.0, 0.8, -33.0) to (0.0, 0.8, -50.0) returned PinMemorial
+PASS ray (0.0, 2.0, -290.0) to (0.0, 2.0, -310.0) returned MainHall
+PASS ray (24.0, 2.0, -435.0) to (24.0, 2.0, -455.0) returned Teaching04
+PASS ray (190.0, 2.0, -504.0) to (190.0, 2.0, -524.0) returned Dormitory07
+PASS ray (-285.0, 1.0, -90.0) to (-315.0, 1.0, -90.0) returned GrandstandSouth
+PASS ray (0.0, 1.0, 30.0) to (0.0, -2.0, 30.0) returned Ground
+PASS ray (0.0, 1.0, 70.0) to (0.0, 1.0, 82.0) returned Perimeter
+Master textures resolved: 33, meshes: 82
+HTTP 127.0.0.1:8099/index.pck matches build/web/index.pck
+Zip CRC and byte comparison PASS, 9 files, 23985336 bytes
+SHA256 d68aa9b12f3709818fb358eecf590d770e66caaa9bb68177211fd30ccc2c9847
+WUCHENG 85 meshes 445 collision boxes 254108 triangles
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Teaching04 [P: (-23.70169, 0.0, -484.1767), S: (64.82254, 20.1, 40.06763)]
+PASS Dormitory07 [P: (145.1708, 0.0, -531.6675), S: (92.08745, 23.2, 19.87497)]
+PASS ray (32.0, 1.0, -202.0) to (32.0, 1.0, -210.0) returned clear
+PASS ray (76.0, 1.0, -201.5) to (85.0, 1.0, -210.5) returned NorthStair_East
+PASS ray (71.0, 1.0, -121.5) to (80.0, 1.0, -130.5) returned CourtStair_East
+PASS ray (-71.0, 1.0, -121.5) to (-80.0, 1.0, -130.5) returned CourtStair_West
+PASS ray (14.0, 1.0, 10.0) to (14.0, 1.0, -5.0) returned SouthGate
+PASS ray (0.0, 1.0, 30.0) to (0.0, 1.0, -35.0) returned clear
+PASS ray (0.0, 0.8, -33.0) to (0.0, 0.8, -50.0) returned PinMemorial
+PASS ray (0.0, 2.0, -290.0) to (0.0, 2.0, -310.0) returned MainHall
+PASS ray (24.0, 2.0, -435.0) to (24.0, 2.0, -455.0) returned Teaching04
+PASS ray (190.0, 2.0, -504.0) to (190.0, 2.0, -524.0) returned Dormitory07
+PASS ray (-285.0, 1.0, -90.0) to (-315.0, 1.0, -90.0) returned GrandstandSouth
+PASS ray (0.0, 1.0, 30.0) to (0.0, -2.0, 30.0) returned Ground
+PASS ray (0.0, 1.0, 70.0) to (0.0, 1.0, 82.0) returned Perimeter
+2018级9班 · 推门与往返路线
+WUCHENG 102 meshes 524 collision boxes 347025 triangles
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Teaching04 [P: (-23.70169, 0.0, -484.1767), S: (64.82254, 20.1, 40.06763)]
+PASS Dormitory07 [P: (145.1708, 0.0, -531.6675), S: (92.08745, 23.2, 19.87497)]
+PASS ray (32.0, 1.0, -202.0) to (32.0, 1.0, -210.0) returned clear
+PASS ray (76.35, 1.0, -201.15) to (85.35, 1.0, -210.15) returned EntryRight
+PASS ray (75.0, 6.0, -221.0) to (75.0, 6.0, -219.0) returned NineRear
+PASS ray (67.34, 6.0, -221.0) to (67.34, 6.0, -219.0) returned NineFront
+PASS ray (71.0, 1.0, -121.5) to (80.0, 1.0, -130.5) returned CourtStair_East
+PASS ray (-71.0, 1.0, -121.5) to (-80.0, 1.0, -130.5) returned CourtStair_West
+PASS ray (14.0, 1.0, 10.0) to (14.0, 1.0, -5.0) returned SouthGate
+PASS ray (0.0, 1.0, 30.0) to (0.0, 1.0, -35.0) returned clear
+PASS ray (0.0, 0.8, -33.0) to (0.0, 0.8, -50.0) returned PinMemorial
+PASS ray (0.0, 2.0, -290.0) to (0.0, 2.0, -310.0) returned MainHall
+PASS ray (24.0, 2.0, -435.0) to (24.0, 2.0, -455.0) returned Teaching04
+PASS ray (190.0, 2.0, -504.0) to (190.0, 2.0, -524.0) returned Dormitory07
+PASS ray (-285.0, 1.0, -90.0) to (-315.0, 1.0, -90.0) returned GrandstandSouth
+PASS ray (0.0, 1.0, 30.0) to (0.0, -2.0, 30.0) returned Ground
+PASS ray (0.0, 1.0, 70.0) to (0.0, 1.0, 82.0) returned Perimeter
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS (77.1, 0.04, -202.6) at (77.02717, -0.000799, -202.5272)
+PASS (81.4, 0.78, -206.9) at (81.3316, 0.780215, -206.8316)
+PASS (81.4, 0.78, -211.4) at (81.39605, 0.780215, -211.4021)
+PASS (81.4, 2.665, -216.54) at (81.39976, 2.665765, -216.5125)
+PASS (79.15, 2.665, -216.54) at (79.17605, 2.665765, -216.5367)
+PASS (79.15, 4.55, -210.5) at (79.15104, 4.550944, -210.4728)
+PASS (77.05, 4.55, -210.5) at (77.07398, 4.550944, -210.4966)
+PASS (77.05, 4.55, -221.38) at (77.05063, 4.550944, -221.3739)
+PASS (75.0, 4.55, -221.38) at (74.9734, 4.550944, -221.3793)
+PASS (75.0, 4.55, -215.48) at (74.99876, 4.550944, -215.4887)
+PASS (68.28, 4.55, -215.48) at (68.3015, 4.550944, -215.4803)
+PASS (68.19, 4.55, -218.23) at (68.12984, 4.550817, -218.0799)
+PASS (67.36, 4.55, -218.86) at (67.40536, 4.549839, -218.8154)
+PASS (67.36, 4.55, -221.47) at (67.32983, 4.550941, -221.4637)
+PASS (77.05, 4.55, -221.47) at (77.03378, 4.550941, -221.4698)
+PASS (77.05, 4.55, -210.45) at (77.04961, 4.550941, -210.4459)
+PASS (79.15, 4.55, -210.45) at (79.12684, 4.550941, -210.4495)
+PASS (79.15, 2.665, -216.54) at (79.14905, 2.664738, -216.5616)
+PASS (81.4, 2.665, -216.54) at (81.37292, 2.664738, -216.5426)
+PASS (81.4, 0.78, -207.0) at (81.39925, 0.779778, -206.9834)
+PASS (75.0, 0.0, -200.5) at (75.03996, -0.000845, -200.5381)
+Door (80.09063, 0.78, -205.5906) open=true
+Door (67.325, 4.55, -220.0) open=true
+Door (74.995, 4.55, -220.0) open=true
+Chrome/157.0.8103.78
+http://127.0.0.1:46641/index.html?class=9 1280x720 index.pck 17762024
+[log] Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+[log] OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+[log] Build configuration: Emscripten 6.0.12, single-threaded, no GDExtension support.
+Godot splash removed after 5.103 s
+WebGL renderer: ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL 4.5.0)
+Start screenshot received after 5.353 s
+Pointer lock active
+W held for 3011 ms. Browser RAF/s 60.1 (not engine FPS)
+Teaching entrance run finished. Inspect vestibule.png
+
+2026-12-23 — Classroom, freestanding placard and straight flights
+WUCHENG 104 meshes 510 collision boxes 392751 triangles
+GLB 52 images. Class blade signs on NineCorridor, class_std on NineStandard. No way, upstairs, turn, right_turn or dream materials.
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Teaching04 [P: (-23.70169, 0.0, -484.1767), S: (64.82254, 20.1, 40.06763)]
+PASS Dormitory07 [P: (145.1708, 0.0, -531.6675), S: (92.08745, 23.2, 19.87497)]
+PASS ray (32.0, 1.0, -202.0) to (32.0, 1.0, -210.0) returned clear
+PASS ray (76.35, 1.0, -201.15) to (85.35, 1.0, -210.15) returned EntryRight
+PASS ray (75.0, 6.0, -221.0) to (75.0, 6.0, -219.0) returned NineRear
+PASS ray (67.34, 6.0, -221.0) to (67.34, 6.0, -219.0) returned NineFront
+PASS ray (71.0, 1.0, -121.5) to (80.0, 1.0, -130.5) returned CourtStair_East
+PASS ray (-71.0, 1.0, -121.5) to (-80.0, 1.0, -130.5) returned CourtStair_West
+PASS ray (14.0, 1.0, 10.0) to (14.0, 1.0, -5.0) returned SouthGate
+PASS ray (0.0, 1.0, 30.0) to (0.0, 1.0, -35.0) returned clear
+PASS ray (0.0, 0.8, -33.0) to (0.0, 0.8, -50.0) returned PinMemorial
+PASS ray (0.0, 2.0, -290.0) to (0.0, 2.0, -310.0) returned MainHall
+PASS ray (24.0, 2.0, -435.0) to (24.0, 2.0, -455.0) returned Teaching04
+PASS ray (190.0, 2.0, -504.0) to (190.0, 2.0, -524.0) returned Dormitory07
+PASS ray (-285.0, 1.0, -90.0) to (-315.0, 1.0, -90.0) returned GrandstandSouth
+PASS ray (0.0, 1.0, 30.0) to (0.0, -2.0, 30.0) returned Ground
+PASS ray (0.0, 1.0, 70.0) to (0.0, 1.0, 82.0) returned Perimeter
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS (77.1, 0.04, -202.6) at (77.02717, -0.000799, -202.5272)
+PASS (81.4, 0.78, -206.9) at (81.3316, 0.780215, -206.8316)
+PASS (81.4, 0.78, -210.81) at (81.39556, 0.780215, -210.8148)
+PASS (81.4, 2.665, -215.55) at (81.39977, 2.665157, -215.5783)
+PASS (81.4, 4.55, -221.38) at (81.39999, 4.549945, -221.3673)
+PASS (75.0, 4.55, -221.38) at (74.99606, 4.549945, -221.3794)
+PASS (75.0, 4.55, -215.48) at (74.9998, 4.549945, -215.4888)
+PASS (68.28, 4.55, -215.48) at (68.30254, 4.549945, -215.4804)
+PASS (68.19, 4.55, -218.23) at (68.11189, 4.550936, -218.1726)
+PASS (67.36, 4.55, -218.86) at (67.39092, 4.550806, -218.8131)
+PASS (67.36, 4.55, -221.47) at (67.33221, 4.550932, -221.4868)
+PASS (79.15, 4.55, -221.47) at (79.16283, 4.550932, -221.4704)
+PASS (79.15, 2.665, -215.55) at (79.15063, 2.665233, -215.5751)
+PASS (79.15, 0.78, -210.31) at (79.15005, 0.780943, -210.3387)
+PASS (81.4, 0.78, -207.0) at (81.30804, 0.780943, -207.0625)
+PASS (75.0, 0.0, -200.5) at (75.08678, -0.000819, -200.5831)
+Door (80.09063, 0.78, -205.5906) open=true
+Door (67.325, 4.55, -220.0) open=true
+Door (74.995, 4.55, -220.0) open=true
+Chrome/157.0.8103.78
+http://127.0.0.1:39061/index.html?class=9 1280x720 index.pck 23861540
+[log] Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+[log] OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+[log] Build configuration: Emscripten 6.0.12, single-threaded, no GDExtension support.
+Godot splash removed after 5.175 s
+WebGL renderer: ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL 4.5.0)
+Start screenshot received after 5.422 s
+Pointer lock active
+W held for 3013 ms. Browser RAF/s 60.1 (not engine FPS)
+Teaching entrance run finished. Inspect vestibule.png
+HTTP 8099 index.pck compared byte for byte. Web ZIP CRC verified.
+
+2026-12-23 — Switchback with wall handrails only, shared landing and classroom corridor
+WUCHENG 104 meshes 517 collision boxes 392591 triangles
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Teaching04 [P: (-23.70169, 0.0, -484.1767), S: (64.82254, 20.1, 40.06763)]
+PASS Dormitory07 [P: (145.1708, 0.0, -531.6675), S: (92.08745, 23.2, 19.87497)]
+PASS ray (32.0, 1.0, -202.0) to (32.0, 1.0, -210.0) returned clear
+PASS ray (76.35, 1.0, -201.15) to (85.35, 1.0, -210.15) returned EntryRight
+PASS ray (81.44, 3.55, -226.05) to (79.18, 3.55, -226.05) returned clear
+PASS ray (79.18, 5.55, -221.1) to (75.0, 5.55, -221.1) returned clear
+PASS ray (75.0, 6.0, -221.0) to (75.0, 6.0, -219.0) returned NineRear
+PASS ray (67.34, 6.0, -221.0) to (67.34, 6.0, -219.0) returned NineFront
+PASS ray (71.0, 1.0, -121.5) to (80.0, 1.0, -130.5) returned CourtStair_East
+PASS ray (-71.0, 1.0, -121.5) to (-80.0, 1.0, -130.5) returned CourtStair_West
+PASS ray (14.0, 1.0, 10.0) to (14.0, 1.0, -5.0) returned SouthGate
+PASS ray (0.0, 1.0, 30.0) to (0.0, 1.0, -35.0) returned clear
+PASS ray (0.0, 0.8, -33.0) to (0.0, 0.8, -50.0) returned PinMemorial
+PASS ray (0.0, 2.0, -290.0) to (0.0, 2.0, -310.0) returned MainHall
+PASS ray (24.0, 2.0, -435.0) to (24.0, 2.0, -455.0) returned Teaching04
+PASS ray (190.0, 2.0, -504.0) to (190.0, 2.0, -524.0) returned Dormitory07
+PASS ray (-285.0, 1.0, -90.0) to (-315.0, 1.0, -90.0) returned GrandstandSouth
+PASS ray (0.0, 1.0, 30.0) to (0.0, -2.0, 30.0) returned Ground
+PASS ray (0.0, 1.0, 70.0) to (0.0, 1.0, 82.0) returned Perimeter
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS (77.1, 0.04, -202.6) at (77.02717, -0.000799, -202.5272)
+PASS (81.4, 0.78, -206.9) at (81.3316, 0.780215, -206.8316)
+PASS (81.44, 0.78, -210.81) at (81.43293, 0.780215, -210.814)
+PASS (81.44, 0.78, -221.1) at (81.43981, 0.780215, -221.1046)
+PASS (81.44, 2.665, -226.05) at (81.43999, 2.665632, -226.0626)
+PASS (79.18, 2.665, -226.05) at (79.14275, 2.665632, -226.0512)
+PASS (79.18, 4.55, -221.1) at (79.17809, 4.55026, -221.093)
+PASS (75.0, 4.55, -221.1) at (74.97418, 4.55026, -221.0996)
+PASS (75.0, 4.55, -215.48) at (74.99866, 4.55026, -215.5023)
+PASS (68.28, 4.55, -215.48) at (68.30141, 4.55026, -215.481)
+PASS (68.19, 4.55, -218.23) at (68.12985, 4.550817, -218.0809)
+PASS (67.36, 4.55, -218.86) at (67.40448, 4.549934, -218.8161)
+PASS (67.36, 4.55, -221.1) at (67.32703, 4.550941, -221.1038)
+PASS (79.18, 4.55, -221.1) at (79.15765, 4.550941, -221.1001)
+PASS (79.18, 2.665, -226.05) at (79.17876, 2.664849, -226.0423)
+PASS (81.44, 2.665, -226.05) at (81.47599, 2.664849, -226.0493)
+PASS (81.44, 0.78, -221.1) at (81.44202, 0.780224, -221.1084)
+PASS (81.44, 0.78, -210.31) at (81.44005, 0.780224, -210.3044)
+PASS (81.4, 0.78, -207.0) at (81.40291, 0.780224, -206.9805)
+PASS (75.0, 0.0, -200.5) at (75.0905, -0.000212, -200.5894)
+Door (80.09063, 0.78, -205.5906) open=true
+Door (67.325, 4.55, -220.0) open=true
+Door (74.995, 4.55, -220.0) open=true
+Chrome/157.0.8103.78
+http://127.0.0.1:38253/index.html?class=9 1280x720 index.pck 23876340
+[log] Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+[log] OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+[log] Build configuration: Emscripten 6.0.12, single-threaded, no GDExtension support.
+Godot splash removed after 5.343 s
+WebGL renderer: ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL 4.5.0)
+Start screenshot received after 5.563 s
+Pointer lock active
+W held for 3007 ms. Browser RAF/s 59.5 (not engine FPS)
+Teaching entrance run finished. Inspect vestibule.png
+HTTP 8099 index.pck compared byte for byte. Web ZIP CRC verified.

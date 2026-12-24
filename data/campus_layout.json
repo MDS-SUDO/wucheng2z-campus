@@ -1,0 +1,1012 @@
+{
+  "meta": {
+    "name": "武城县第二中学（武城二中）",
+    "title": "武城二中校园漫游",
+    "origin_px": [
+      764,
+      1312
+    ],
+    "meters_per_pixel": 0.4757,
+    "campus_bounds_px": [
+      55,
+      150,
+      1300,
+      1310
+    ],
+    "south_gate_px": [
+      764,
+      1312
+    ],
+    "notes": "平面取自公开卫星影像（高德影像，GCJ-02，仅作建模参考），建筑高度与用途为公开照片和文章推测；坐标以像素记录，运行时换算为米。"
+  },
+  "buildings": [
+    {
+      "id": "north_apartments",
+      "name": "教工家属楼（北区）",
+      "style": "cream",
+      "floors": 4,
+      "floor_h": 3.0,
+      "roof": "roof_red",
+      "gable": 2.4,
+      "parts": [
+        [
+          220,
+          158,
+          520,
+          196
+        ],
+        [
+          555,
+          158,
+          705,
+          196
+        ],
+        [
+          198,
+          230,
+          345,
+          270
+        ],
+        [
+          362,
+          230,
+          525,
+          270
+        ],
+        [
+          545,
+          230,
+          700,
+          270
+        ],
+        [
+          190,
+          320,
+          345,
+          360
+        ],
+        [
+          365,
+          320,
+          525,
+          360
+        ],
+        [
+          545,
+          320,
+          700,
+          360
+        ],
+        [
+          185,
+          405,
+          345,
+          442
+        ],
+        [
+          365,
+          405,
+          525,
+          442
+        ],
+        [
+          545,
+          405,
+          700,
+          442
+        ]
+      ]
+    },
+    {
+      "id": "courtyard",
+      "name": "院落式教学楼（北区）",
+      "style": "white_pink",
+      "floors": 5,
+      "floor_h": 3.6,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          655,
+          420,
+          830,
+          447
+        ],
+        [
+          655,
+          512,
+          830,
+          540
+        ],
+        [
+          655,
+          447,
+          682,
+          512
+        ],
+        [
+          803,
+          447,
+          830,
+          512
+        ]
+      ]
+    },
+    {
+      "id": "north_feature",
+      "name": "报告厅 / 图书馆（北区）",
+      "style": "white_pink",
+      "floors": 5,
+      "floor_h": 3.6,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          848,
+          462,
+          965,
+          535
+        ]
+      ]
+    },
+    {
+      "id": "main_building",
+      "name": "主楼（教学 / 综合楼）",
+      "style": "pink",
+      "floors": 5,
+      "floor_h": 3.6,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          635,
+          632,
+          995,
+          702
+        ]
+      ]
+    },
+    {
+      "id": "main_glass",
+      "name": "主楼中央玻璃厅",
+      "style": "glass",
+      "floors": 6,
+      "floor_h": 3.6,
+      "height_m": 24.0,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          766,
+          612,
+          840,
+          714
+        ]
+      ]
+    },
+    {
+      "id": "west_hall",
+      "name": "西区教学楼",
+      "style": "white_pink",
+      "floors": 4,
+      "floor_h": 3.6,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          515,
+          822,
+          655,
+          882
+        ]
+      ]
+    },
+    {
+      "id": "east_c_l",
+      "name": "东南区教学楼",
+      "style": "white_pink",
+      "floors": 5,
+      "floor_h": 3.6,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          885,
+          825,
+          1080,
+          885
+        ],
+        [
+          1015,
+          885,
+          1080,
+          1010
+        ],
+        [
+          885,
+          955,
+          1010,
+          1010
+        ]
+      ]
+    },
+    {
+      "id": "u_west",
+      "name": "西南区教学楼（U 形）",
+      "style": "white_pink",
+      "floors": 5,
+      "floor_h": 3.6,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          560,
+          1000,
+          730,
+          1035
+        ],
+        [
+          560,
+          1035,
+          590,
+          1170
+        ],
+        [
+          700,
+          1035,
+          730,
+          1170
+        ]
+      ]
+    },
+    {
+      "id": "u_east",
+      "name": "南部教学楼（U 形）",
+      "style": "white_pink",
+      "floors": 5,
+      "floor_h": 3.6,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          825,
+          1015,
+          990,
+          1050
+        ],
+        [
+          825,
+          1050,
+          855,
+          1170
+        ],
+        [
+          960,
+          1050,
+          990,
+          1170
+        ]
+      ]
+    },
+    {
+      "id": "east_north_block",
+      "name": "东区北侧楼群",
+      "style": "dorm",
+      "floors": 5,
+      "floor_h": 3.3,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          1035,
+          315,
+          1205,
+          350
+        ],
+        [
+          1030,
+          375,
+          1188,
+          405
+        ],
+        [
+          1105,
+          405,
+          1150,
+          440
+        ]
+      ]
+    },
+    {
+      "id": "east_column",
+      "name": "东区条形楼群",
+      "style": "dorm",
+      "floors": 5,
+      "floor_h": 3.3,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          1218,
+          315,
+          1300,
+          350
+        ],
+        [
+          1218,
+          385,
+          1300,
+          412
+        ],
+        [
+          1205,
+          492,
+          1300,
+          528
+        ],
+        [
+          1205,
+          558,
+          1300,
+          596
+        ],
+        [
+          1205,
+          625,
+          1300,
+          690
+        ],
+        [
+          1205,
+          708,
+          1300,
+          745
+        ]
+      ]
+    },
+    {
+      "id": "east_hall_1",
+      "name": "东区食堂 / 报告厅",
+      "style": "concrete",
+      "floors": 3,
+      "floor_h": 3.6,
+      "roof": "roof_gray",
+      "parts": [
+        [
+          1150,
+          795,
+          1285,
+          895
+        ]
+      ]
+    },
+    {
+      "id": "east_building_2",
+      "name": "东区宿舍 / 综合楼",
+      "style": "concrete",
+      "floors": 4,
+      "floor_h": 3.4,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          1180,
+          995,
+          1300,
+          1115
+        ]
+      ]
+    },
+    {
+      "id": "east_south_bar",
+      "name": "东南条形楼",
+      "style": "dorm",
+      "floors": 5,
+      "floor_h": 3.3,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          955,
+          1050,
+          1015,
+          1150
+        ]
+      ]
+    },
+    {
+      "id": "east_small",
+      "name": "东区附属楼",
+      "style": "dorm",
+      "floors": 4,
+      "floor_h": 3.3,
+      "roof": "roof_dark",
+      "parts": [
+        [
+          965,
+          325,
+          1030,
+          365
+        ],
+        [
+          965,
+          505,
+          1030,
+          585
+        ]
+      ]
+    },
+    {
+      "id": "gym",
+      "name": "体育馆 / 艺体中心",
+      "style": "white_pink",
+      "floors": 3,
+      "floor_h": 3.6,
+      "height_m": 12.0,
+      "roof": "roof_blue_solar",
+      "parts": [
+        [
+          110,
+          1230,
+          335,
+          1292
+        ]
+      ]
+    }
+  ],
+  "surfaces": [
+    {
+      "name": "sports_apron",
+      "rect_px": [
+        88,
+        468,
+        372,
+        1222
+      ],
+      "color": [
+        0.52,
+        0.28,
+        0.22
+      ],
+      "y": 0.012
+    },
+    {
+      "name": "courts_apron",
+      "rect_px": [
+        372,
+        468,
+        502,
+        1222
+      ],
+      "color": [
+        0.6,
+        0.33,
+        0.26
+      ],
+      "y": 0.014
+    },
+    {
+      "name": "north_plaza",
+      "rect_px": [
+        575,
+        395,
+        1012,
+        612
+      ],
+      "texture": "paving.png",
+      "tile_m": 3.0,
+      "y": 0.018
+    },
+    {
+      "name": "main_plaza",
+      "rect_px": [
+        650,
+        700,
+        900,
+        795
+      ],
+      "texture": "paving_warm.png",
+      "tile_m": 3.2,
+      "y": 0.022
+    },
+    {
+      "name": "axis",
+      "rect_px": [
+        730,
+        795,
+        800,
+        1312
+      ],
+      "texture": "paving_warm.png",
+      "tile_m": 3.0,
+      "y": 0.024
+    },
+    {
+      "name": "gate_forecourt",
+      "rect_px": [
+        590,
+        1298,
+        955,
+        1322
+      ],
+      "texture": "paving.png",
+      "tile_m": 3.0,
+      "y": 0.02
+    },
+    {
+      "name": "parking",
+      "rect_px": [
+        585,
+        1322,
+        955,
+        1410
+      ],
+      "texture": "asphalt.png",
+      "tile_m": 4.0,
+      "y": 0.018,
+      "parking_lines": true
+    },
+    {
+      "name": "ew_south",
+      "rect_px": [
+        55,
+        1185,
+        1300,
+        1212
+      ],
+      "texture": "asphalt.png",
+      "tile_m": 4.0,
+      "y": 0.02
+    },
+    {
+      "name": "ew_mid",
+      "rect_px": [
+        500,
+        795,
+        1300,
+        815
+      ],
+      "texture": "paving_gray.png",
+      "tile_m": 3.0,
+      "y": 0.016
+    },
+    {
+      "name": "west_service",
+      "rect_px": [
+        495,
+        440,
+        515,
+        1185
+      ],
+      "texture": "paving_gray.png",
+      "tile_m": 3.0,
+      "y": 0.016
+    },
+    {
+      "name": "east_path",
+      "rect_px": [
+        1095,
+        300,
+        1125,
+        1185
+      ],
+      "texture": "paving_gray.png",
+      "tile_m": 3.0,
+      "y": 0.016
+    },
+    {
+      "name": "nw_road",
+      "rect_px": [
+        80,
+        365,
+        520,
+        390
+      ],
+      "texture": "paving_gray.png",
+      "tile_m": 3.0,
+      "y": 0.016
+    },
+    {
+      "name": "east_road_n",
+      "rect_px": [
+        1125,
+        300,
+        1300,
+        318
+      ],
+      "texture": "paving_gray.png",
+      "tile_m": 3.0,
+      "y": 0.016
+    },
+    {
+      "name": "south_road",
+      "world_rect": [
+        -430,
+        50,
+        430,
+        68
+      ],
+      "texture": "asphalt.png",
+      "tile_m": 4.0,
+      "y": 0.01,
+      "lane_marks": true
+    },
+    {
+      "name": "north_road",
+      "world_rect": [
+        -430,
+        -571,
+        430,
+        -553
+      ],
+      "texture": "asphalt.png",
+      "tile_m": 4.0,
+      "y": 0.01,
+      "lane_marks": true
+    },
+    {
+      "name": "east_road",
+      "world_rect": [
+        259,
+        -571,
+        277,
+        68
+      ],
+      "texture": "asphalt.png",
+      "tile_m": 4.0,
+      "y": 0.012,
+      "lane_marks": true
+    },
+    {
+      "name": "west_bank",
+      "world_rect": [
+        -430,
+        -590,
+        -364,
+        80
+      ],
+      "texture": "grass_dry.png",
+      "tile_m": 5.0,
+      "y": 0.004
+    }
+  ],
+  "tracks": [
+    {
+      "name": "北田径场",
+      "center_px": [
+        232,
+        655
+      ],
+      "size_m": [
+        97,
+        177
+      ]
+    },
+    {
+      "name": "南田径场",
+      "center_px": [
+        232,
+        1038
+      ],
+      "size_m": [
+        97,
+        177
+      ]
+    }
+  ],
+  "courts": {
+    "cols_px": [
+      404,
+      466
+    ],
+    "rows_px": [
+      510,
+      545,
+      580,
+      615,
+      650,
+      685,
+      720,
+      755,
+      790,
+      825,
+      910,
+      945,
+      980,
+      1015,
+      1050,
+      1085,
+      1120,
+      1155,
+      1190
+    ],
+    "size_m": [
+      27,
+      14
+    ],
+    "textures": [
+      "court_blue.png",
+      "court_green.png"
+    ]
+  },
+  "green_zones": [
+    {
+      "rect_px": [
+        55,
+        480,
+        96,
+        1300
+      ],
+      "count": 49,
+      "seed": 1,
+      "type": "broad"
+    },
+    {
+      "rect_px": [
+        55,
+        1300,
+        540,
+        1310
+      ],
+      "count": 8,
+      "seed": 2,
+      "type": "broad"
+    },
+    {
+      "rect_px": [
+        515,
+        410,
+        650,
+        605
+      ],
+      "count": 30,
+      "seed": 3,
+      "type": "broad"
+    },
+    {
+      "rect_px": [
+        555,
+        870,
+        730,
+        1000
+      ],
+      "count": 35,
+      "seed": 4,
+      "type": "light"
+    },
+    {
+      "rect_px": [
+        800,
+        870,
+        1005,
+        1000
+      ],
+      "count": 32,
+      "seed": 5,
+      "type": "light"
+    },
+    {
+      "rect_px": [
+        510,
+        1180,
+        700,
+        1300
+      ],
+      "count": 30,
+      "seed": 6,
+      "type": "willow"
+    },
+    {
+      "rect_px": [
+        800,
+        1180,
+        1080,
+        1300
+      ],
+      "count": 30,
+      "seed": 7,
+      "type": "light"
+    },
+    {
+      "rect_px": [
+        1000,
+        480,
+        1195,
+        800
+      ],
+      "count": 73,
+      "seed": 8,
+      "type": "broad"
+    },
+    {
+      "rect_px": [
+        1000,
+        1180,
+        1300,
+        1310
+      ],
+      "count": 38,
+      "seed": 9,
+      "type": "light"
+    },
+    {
+      "rect_px": [
+        1125,
+        880,
+        1180,
+        1000
+      ],
+      "count": 11,
+      "seed": 10,
+      "type": "broad"
+    },
+    {
+      "rect_px": [
+        120,
+        160,
+        700,
+        460
+      ],
+      "count": 22,
+      "seed": 11,
+      "type": "broad"
+    },
+    {
+      "rect_px": [
+        525,
+        460,
+        575,
+        1200
+      ],
+      "count": 16,
+      "seed": 12,
+      "type": "broad"
+    },
+    {
+      "rect_px": [
+        60,
+        1250,
+        110,
+        1310
+      ],
+      "count": 5,
+      "seed": 13,
+      "type": "broad"
+    }
+  ],
+  "tree_rows": [
+    {
+      "x_px": 718,
+      "y0": 810,
+      "y1": 1290,
+      "spacing_px": 32,
+      "type": "light",
+      "jitter_px": 2
+    },
+    {
+      "x_px": 812,
+      "y0": 810,
+      "y1": 1290,
+      "spacing_px": 32,
+      "type": "light",
+      "jitter_px": 2
+    },
+    {
+      "y_px": 1200,
+      "x0": 520,
+      "x1": 1280,
+      "spacing_px": 38,
+      "type": "broad",
+      "jitter_px": 2
+    },
+    {
+      "y_px": 545,
+      "x0": 80,
+      "x1": 490,
+      "spacing_px": 36,
+      "type": "broad",
+      "jitter_px": 2
+    },
+    {
+      "x_px": 632,
+      "y0": 708,
+      "y1": 792,
+      "spacing_px": 22,
+      "type": "light",
+      "jitter_px": 2
+    },
+    {
+      "x_px": 922,
+      "y0": 708,
+      "y1": 792,
+      "spacing_px": 22,
+      "type": "light",
+      "jitter_px": 2
+    },
+    {
+      "y_px": 395,
+      "x0": 530,
+      "x1": 640,
+      "spacing_px": 26,
+      "type": "broad",
+      "jitter_px": 2
+    },
+    {
+      "y_px": 395,
+      "x0": 880,
+      "x1": 1000,
+      "spacing_px": 26,
+      "type": "broad",
+      "jitter_px": 2
+    }
+  ],
+  "landmarks": {
+    "gate": {
+      "center_px": [
+        764,
+        1312
+      ],
+      "width_m": 48,
+      "opening_m": 26,
+      "height_m": 10.8
+    },
+    "flagpole": {
+      "px": [
+        704,
+        762
+      ],
+      "height_m": 14.0
+    },
+    "sculpture": {
+      "px": [
+        760,
+        1208
+      ],
+      "kind": "pin"
+    },
+    "pavilions": [
+      {
+        "px": [
+          1110,
+          700
+        ],
+        "size_m": 4.6
+      },
+      {
+        "px": [
+          575,
+          1170
+        ],
+        "size_m": 4.2
+      }
+    ],
+    "pond": {
+      "px": [
+        1082,
+        668
+      ],
+      "size_m": [
+        26,
+        15
+      ]
+    },
+    "grandstand": {
+      "px": [
+        102,
+        650
+      ],
+      "size_m": [
+        11,
+        58
+      ],
+      "height_m": 7.5,
+      "facing": "east"
+    },
+    "canal": {
+      "world_rect": [
+        -364,
+        -590,
+        -340,
+        90
+      ]
+    },
+    "axis_planters": {
+      "x_px": 765,
+      "y0": 840,
+      "y1": 1270,
+      "spacing_px": 62,
+      "size_m": [
+        5.0,
+        4.0
+      ]
+    }
+  }
+}
